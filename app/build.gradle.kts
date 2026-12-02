@@ -6,12 +6,12 @@ plugins {
 
 android {
     namespace = "cat.dam.andy.app"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "cat.dam.andy.app"
         minSdk = 28
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 
